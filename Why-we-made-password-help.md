@@ -1,1 +1,1 @@
-it helps for you to get safe with very strong passwords enjoy safety from hacker you can check if your password safe from going to this website [GO HERE](havibeenpwned.com)
+It helps for you to get safe with very strong passwords enjoy safety from hacker you can check if your password safe from going to this website [GO HERE](havibeenpwned.com)
