@@ -1,0 +1,1 @@
+it helps for you to get safe with ver strong passwords enjoy
